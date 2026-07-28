@@ -1,180 +1,139 @@
-<<<<<<< HEAD
-# 3D Portfolio Website
+# 🚀 K8s & AWS Hosted 3D Portfolio Website
 
-This repository contains the source code for a personal 3D portfolio built with React, TypeScript, Three.js, React Three Fiber, and GSAP. It includes animated page sections, a character scene, custom cursor interactions, and smooth transitions designed for a modern portfolio experience.
+![Kubernetes](https://img.shields.io/badge/Kubernetes-v1.35.1-82AD27?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Minikube](https://img.shields.io/badge/Minikube-Local_Cluster-82AD27?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Containerized-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-AWS_IaC-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![AWS EC2](https://img.shields.io/badge/AWS_EC2-Live-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI/CD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-Live site: [https://akashrmalhotra.netlify.app/](https://akashrmalhotra.netlify.app/)
+---
 
-![Portfolio Preview](public/images/preview1.png)
+## 🌐 Live AWS Deployment
 
-## Table of Contents
+The 3D portfolio is live and hosted on AWS EC2!
 
-- [Features](#features)
-- [Tech Stack](#tech-stack)
-- [Project Structure](#project-structure)
-- [Getting Started](#getting-started)
-- [Available Scripts](#available-scripts)
-- [GSAP License Note](#gsap-license-note)
-- [Customization Guide](#customization-guide)
-- [Troubleshooting](#troubleshooting)
-- [Deployment](#deployment)
-- [License](#license)
+* 🔗 **Live Web Address:** `http://54.91.79.72`
+* 🐳 **Docker Hub Repository:** `atifimran/portfolio-website:v1`
 
-## Features
+> ⚠️ **Browser Notice for 3D Assets:** 
+> Modern browsers restrict Web Crypto APIs (`crypto.subtle`) on plain HTTP IP addresses. If the loading screen stops at 79%, enable `chrome://flags/#unsafely-treat-insecure-origin-as-secure` in Chrome for `http://54.91.79.72` to allow full WebGL asset rendering.
 
-- Responsive one-page portfolio layout with reusable section components.
-- 3D character scene rendering powered by React Three Fiber and Three.js.
-- GSAP-powered animations and transitions for interactive storytelling.
-- Custom cursor, hover interactions, and scroll-driven visual effects.
-- Organized component architecture with dedicated utilities and style modules.
+---
 
-## Tech Stack
+## 📋 Project Overview
 
-### Core
+A fully containerized 3D interactive portfolio website running locally on a Kubernetes cluster and deployed live to AWS using Infrastructure as Code (IaC). This project showcases an interactive 3D web application built with React, Three.js, and GSAP, orchestrated via Docker, Minikube, and Terraform.
 
-- React 18
-- TypeScript
-- Vite
+### 👤 About Me
 
-### Animation and 3D
+**Atif Imran**  
+*Aspiring DevOps & Cloud Engineer*  
+Passionate about building scalable systems, containerized environments, CI/CD pipelines, and cloud-native infrastructure!
 
-- GSAP + `@gsap/react`
-- Three.js
-- `@react-three/fiber`
-- `@react-three/drei`
-- `@react-three/postprocessing`
-- `@react-three/cannon`
-- `@react-three/rapier`
+---
 
-### Supporting Libraries
+## 🚀 Featured Projects & Highlights
 
-- `react-icons`
-- `react-fast-marquee`
-- `@vercel/analytics`
+* ☁️ **AWS Infrastructure as Code:** Provisioned AWS EC2 instance and Security Groups using Terraform (`terraform/`).
+* 🐳 **Multi-Stage Containerization:** Optimized Docker build hosted on Docker Hub (`atifimran/portfolio-website:v1`) serving production static assets using high-performance Nginx.
+* ☸️ **Kubernetes Orchestration:** Local deployment and service exposure running via Minikube cluster (`k8s/`).
+* 🤖 **One-Click Local Automation:** Automated deployment via `./start-portfolio.sh` shell script.
+* 🔄 **Automated CI/CD Pipeline:** Native GitHub Actions workflow validating repository structure, manifests, and build configuration.
 
-## Project Structure
+---
 
-```text
-.
-├── public/                    # Static assets
-├── src/
-│   ├── assets/                # Local media/assets
-│   ├── components/
-│   │   ├── Character/         # 3D scene + character logic/utilities
-│   │   ├── styles/            # Section/component CSS files
-│   │   ├── About.tsx
-│   │   ├── Career.tsx
-│   │   ├── Contact.tsx
-│   │   ├── Landing.tsx
-│   │   ├── MainContainer.tsx  # Main page composition
-│   │   ├── Navbar.tsx
-│   │   ├── TechStack.tsx
-│   │   ├── WhatIDo.tsx
-│   │   └── Work.tsx
-│   ├── context/               # Global providers (loading state, etc.)
-│   ├── data/                  # Static data/content definitions
-│   ├── App.tsx
-│   └── main.tsx
-├── package.json
-└── vite.config.ts
+## 🛠️ Technology Stack
+
+| Technology | Version / Tool | Purpose |
+| :--- | :--- | :--- |
+| **Ubuntu** | 22.04 / 24.04 LTS | Workstation Operating System (WSL2) |
+| **Docker** | Latest | Containerization & Nginx Static Hosting |
+| **AWS EC2** | Ubuntu 22.04 AMI | Cloud Host Instance |
+| **Terraform** | AWS Provider ~> 5.0 | Infrastructure as Code (IaC) |
+| **Kubernetes** | Minikube | Local Cluster Orchestration & Networking |
+| **Frontend Framework** | React 18 + Vite | 3D Interactive Portfolio UI |
+| **3D & Animation** | Three.js / R3F / GSAP | 3D Character Models & Smooth Scrolling |
+| **GitHub Actions** | Latest | CI/CD Integration & Automated Workflows |
+
+---
+
+## 🚀 Quick Start & Deployment Guide
+
+### 1. Build and Push Docker Image
+
+```bash
+# Build local Docker image
+docker build -t portfolio-website:v1 .
+
+# Tag and push to Docker Hub
+docker tag portfolio-website:v1 atifimran/portfolio-website:v1
+docker push atifimran/portfolio-website:v1
+
 ```
 
-## Getting Started
+### 2. Deploy AWS Infrastructure with Terraform
 
-### Prerequisites
+```bash
+cd terraform
 
-- Node.js 18+ (recommended)
-- npm 9+ (or compatible)
+# Initialize Terraform plugins
+terraform init
 
-### Installation
+# Apply infrastructure creation
+terraform apply
 
-1. Clone the repository:
+```
 
-   ```bash
-   git clone <your-repository-url>
-   cd 3d-portfolio
-   ```
+### 3. Local Kubernetes (Minikube) Launch
 
-2. Install dependencies:
+```bash
+# Apply Kubernetes deployment and service
+kubectl apply -f k8s/deployment.yaml
+kubectl apply -f k8s/service.yaml
 
-   ```bash
-   npm install
-   ```
+# Or use the 1-click script
+./start-portfolio.sh
 
-3. Start the local development server:
+```
 
-   ```bash
-   npm run dev
-   ```
+---
 
-4. Open the URL shown in the terminal (typically `http://localhost:5173`).
+## 📁 Project Structure
 
-## Available Scripts
+```text
+MY_3D_Portfolio/
+├── 📂 .github/
+│   └── 📂 workflows/
+│       └── 📄 ci.yml            # GitHub Actions CI/CD Pipeline
+├── 📂 k8s/
+│   ├── 📄 deployment.yaml       # Kubernetes Deployment & Replica Set
+│   └── 📄 service.yaml          # Kubernetes NodePort Service
+├── 📂 terraform/
+│   ├── 📄 main.tf               # AWS Security Groups & EC2 Blueprint
+│   ├── 📄 provider.tf           # HashiCorp AWS Provider setup
+│   └── 📄 variables.tf          # Configurable region & instance variables
+├── 📂 src/                      # 3D React Application Source Code
+├── 📂 public/                   # Static 3D Models & Media
+├── 📄 Dockerfile                # Multi-stage Docker Container Build
+├── 📄 start-portfolio.sh        # Bash Shell Script for 1-Click Launch
+└── 📄 README.md                 # Project Documentation
 
-- `npm run dev`  
-  Starts Vite dev server and exposes host for local network testing.
+```
 
-- `npm run build`  
-  Type-checks and builds a production-ready bundle.
+```
 
-- `npm run preview`  
-  Serves the production build locally for verification.
+---
 
-- `npm run lint`  
-  Runs ESLint checks across the project.
+### Step 2: Push everything to GitHub!
 
-## GSAP License Note
+Now run your final Git workflow to publish your repo:
 
-This project uses the standard `gsap` package, including bonus plugins now available in the core package.
+```bash
+git add README.md .gitignore
+git commit -m "docs: update README with live AWS deployment, Docker Hub repo, and Terraform steps"
+git branch -M main
+git remote add origin 
+git push -u origin main
 
-- Install dependencies with `npm install`.
-- If migrating from older setups, remove `gsap-trial` from your project.
-
-Read official installation guidance here: [GSAP Installation Docs](https://gsap.com/docs/v3/Installation/)
-
-## Customization Guide
-
-You can adapt this portfolio to your own profile by updating the following areas:
-
-- **Content sections**: Edit files in `src/components/` such as `About.tsx`, `Career.tsx`, `WhatIDo.tsx`, and `Work.tsx`.
-- **Data source**: Update static values in files under `src/data/`.
-- **Styling**: Modify component styles in `src/components/styles/` and global styles in `src/index.css` / `src/App.css`.
-- **3D scene behavior**: Adjust scene logic in `src/components/Character/` and related utilities.
-- **Animations**: Tweak GSAP utilities under `src/components/utils/`.
-
-## Troubleshooting
-
-- **Blank screen in development**  
-  Check browser console for module import errors and verify all dependencies are installed.
-
-- **3D performance issues on low-end devices**  
-  Reduce scene complexity and post-processing effects in the character/scene utilities.
-
-- **GSAP plugin errors**  
-  Ensure you have the correct plugin package and license configuration for your target environment.
-
-- **TypeScript build failures**  
-  Run `npm run build` and address reported type errors before deploying.
-
-## Deployment
-
-1. Create a production build:
-
-   ```bash
-   npm run build
-   ```
-
-2. Validate locally:
-
-   ```bash
-   npm run preview
-   ```
-
-3. Deploy the generated `dist/` folder to your hosting provider (for example Vercel, Netlify, or Cloudflare Pages).
-
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
-=======
-# My-3D-Portfolio-Website
->>>>>>> 767553b30387b22fad1265fbd2db8812d85f3742
+```

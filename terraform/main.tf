@@ -42,10 +42,17 @@ data "aws_ami" "ubuntu" {
   }
 }
 
+# AWS Key Pair using your local public key
+resource "aws_key_pair" "portfolio_key" {
+  key_name   = "portfolio-key"
+  public_key = file("~/.ssh/portfolio_key.pub")
+}
+
 # EC2 Instance Creation
 resource "aws_instance" "portfolio_server" {
-  ami                   = data.aws_ami.ubuntu.id
-  instance_type         = var.instance_type
+  ami                    = data.aws_ami.ubuntu.id
+  instance_type          = var.instance_type
+  key_name               = aws_key_pair.portfolio_key.key_name
   vpc_security_group_ids = [aws_security_group.portfolio_sg.id]
 
   # User data script runs automatically when instance boots up
@@ -55,7 +62,7 @@ resource "aws_instance" "portfolio_server" {
               sudo apt-get install -y docker.io
               sudo systemctl start docker
               sudo systemctl enable docker
-              sudo docker run -d -p 80:80 portfolio-website:v1
+              sudo docker run -d -p 80:80 YOUR_DOCKERHUB_USERNAME/portfolio-website:v1
               EOF
 
   tags = {

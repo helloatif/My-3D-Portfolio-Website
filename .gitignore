@@ -18,3 +18,7 @@ build/
 # OS/Editor files
 .DS_Store
 Thumbs.db
+# Keys & Tar Archives
+portfolio_key*
+*.pem
+*.tar
