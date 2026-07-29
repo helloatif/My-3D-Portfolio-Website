@@ -14,7 +14,7 @@
 The 3D portfolio is live and hosted on AWS EC2!
 
 * 🔗 **Live Web Address:** `http://54.91.79.72`
-* 🐳 **Docker Hub Repository:** `atifimran/portfolio-website:v1`
+* 🐳 **Docker Hub Repository:** `atifimran/portfolio-website:v2`
 
 > ⚠️ **Browser Notice for 3D Assets:** 
 > Modern browsers restrict Web Crypto APIs (`crypto.subtle`) on plain HTTP IP addresses. If the loading screen stops at 79%, enable `chrome://flags/#unsafely-treat-insecure-origin-as-secure` in Chrome for `http://54.91.79.72` to allow full WebGL asset rendering.
@@ -36,7 +36,7 @@ Passionate about building scalable systems, containerized environments, CI/CD pi
 ## 🚀 Featured Projects & Highlights
 
 * ☁️ **AWS Infrastructure as Code:** Provisioned AWS EC2 instance and Security Groups using Terraform (`terraform/`).
-* 🐳 **Multi-Stage Containerization:** Optimized Docker build hosted on Docker Hub (`atifimran/portfolio-website:v1`) serving production static assets using high-performance Nginx.
+* 🐳 **Multi-Stage Containerization:** Optimized Docker build hosted on Docker Hub (`atifimran/portfolio-website:v2`) serving production static assets using high-performance Nginx.
 * ☸️ **Kubernetes Orchestration:** Local deployment and service exposure running via Minikube cluster (`k8s/`).
 * 🤖 **One-Click Local Automation:** Automated deployment via `./start-portfolio.sh` shell script.
 * 🔄 **Automated CI/CD Pipeline:** Native GitHub Actions workflow validating repository structure, manifests, and build configuration.
@@ -64,11 +64,11 @@ Passionate about building scalable systems, containerized environments, CI/CD pi
 
 ```bash
 # Build local Docker image
-docker build -t portfolio-website:v1 .
+docker build -t portfolio-website:v2 .
 
 # Tag and push to Docker Hub
-docker tag portfolio-website:v1 atifimran/portfolio-website:v1
-docker push atifimran/portfolio-website:v1
+docker tag portfolio-website:v2 atifimran/portfolio-website:v2
+docker push atifimran/portfolio-website:v2
 
 ```
 

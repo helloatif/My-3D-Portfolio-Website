@@ -1,0 +1,11 @@
+node_modules
+dist
+.git
+.github
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+*.tsbuildinfo
+minikube-linux-amd64
+kubectl
+.DS_Store
+npm-debug.log

@@ -62,7 +62,7 @@ resource "aws_instance" "portfolio_server" {
               sudo apt-get install -y docker.io
               sudo systemctl start docker
               sudo systemctl enable docker
-              sudo docker run -d -p 80:80 YOUR_DOCKERHUB_USERNAME/portfolio-website:v1
+              sudo docker run -d -p 80:80 YOUR_DOCKERHUB_USERNAME/portfolio-website:v2
               EOF
 
   tags = {

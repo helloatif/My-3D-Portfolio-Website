@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: portfolio
-        image: portfolio-website:v1
+        image: portfolio-website:v2
         imagePullPolicy: Never
         ports:
         - containerPort: 80
