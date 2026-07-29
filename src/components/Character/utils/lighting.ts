@@ -18,24 +18,40 @@ const setLighting = (scene: THREE.Scene) => {
   pointLight.castShadow = true;
   scene.add(pointLight);
 
+  // Note: Double check your file name in public/models/
+  // If it's spelled "char_environment.hdr", update "char_enviorment.hdr" below to match!
   new RGBELoader()
     .setPath("/models/")
-    .load("char_enviorment.hdr?v=2", function (texture) {
+    .load("char_enviorment.hdr", function (texture) {
       texture.mapping = THREE.EquirectangularReflectionMapping;
       scene.environment = texture;
       scene.environmentIntensity = 0;
       scene.environmentRotation.set(5.76, 85.85, 1);
     });
 
-  function setPointLight(screenLight: any) {
-    if (screenLight.material.opacity > 0.9) {
-      pointLight.intensity = screenLight.material.emissiveIntensity * 20;
+  function setPointLight(screenLight: THREE.Object3D | null) {
+    if (!(screenLight instanceof THREE.Mesh)) {
+      pointLight.intensity = 0;
+      return;
+    }
+
+    const material = screenLight.material;
+
+    if (Array.isArray(material)) {
+      pointLight.intensity = 0;
+      return;
+    }
+
+    if (material.opacity > 0.9) {
+      pointLight.intensity = (material.emissiveIntensity ?? 1) * 20;
     } else {
       pointLight.intensity = 0;
     }
   }
+
   const duration = 2;
   const ease = "power2.inOut";
+
   function turnOnLights() {
     gsap.to(scene, {
       environmentIntensity: 0.64,
