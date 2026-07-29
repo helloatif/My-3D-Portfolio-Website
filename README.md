@@ -7,7 +7,7 @@
 ![Terraform](https://img.shields.io/badge/Terraform-AWS_IaC-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
 ![AWS EC2](https://img.shields.io/badge/AWS_EC2-Live-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-CI/CD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
+[![Netlify Status](https://api.netlify.com/api/v1/badges/8bcdb1dc-254c-4b4e-89e7-fe11bca278fa/deploy-status)](https://app.netlify.com/projects/awshostingportfolio/deploys)
 ---
 
 ## 🌐 Live AWS Deployment
