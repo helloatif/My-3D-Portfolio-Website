@@ -5,15 +5,6 @@ import { MdArrowBack, MdArrowForward } from "react-icons/md";
 
 const projects = [
   {
-    title: "DevSecOps Pipeline & Kubernetes Deployment",
-    category: "CI/CD & Kubernetes",
-    tools: "Docker, Kubernetes, GitHub Actions, Node.js",
-    image: "https://placehold.co/600x400/0ea5a4/ffffff?text=DevSecOps",
-    link: "https://github.com/helloatif/devsecops-workshop",
-    description:
-      "Built and deployed a containerized Node.js application using Docker and Kubernetes (Minikube), implementing a complete CI/CD pipeline with GitHub Actions.",
-  },
-  {
     title: "AI-Based Urdu & Punjabi Learning App",
     category: "Mobile App",
     tools: "Flutter, Firebase, XLM-RoBERTa",
@@ -21,6 +12,15 @@ const projects = [
     link: "https://github.com/helloatif/Ai-Learning-App-Urdu-and-Punjabi",
     description:
       "Developed a bilingual mobile learning app with AI-powered grammar correction using XLM-RoBERTa.",
+  },
+  {
+    title: "DevSecOps Pipeline & Kubernetes Deployment",
+    category: "CI/CD & Kubernetes",
+    tools: "Docker, Kubernetes, GitHub Actions, Node.js",
+    image: "https://placehold.co/600x400/0ea5a4/ffffff?text=DevSecOps",
+    link: "https://github.com/helloatif/devsecops-workshop",
+    description:
+      "Built and deployed a containerized Node.js application using Docker and Kubernetes (Minikube), implementing a complete CI/CD pipeline with GitHub Actions.",
   },
   {
     title: "2D F1 Racing Game",
@@ -96,21 +96,6 @@ const Work = () => {
               {projects.map((project, index) => (
                 <div className="carousel-slide" key={index}>
                   <div className="carousel-content">
-                    <div className="carousel-info">
-                      <div className="carousel-number">
-                        <h3>0{index + 1}</h3>
-                      </div>
-                      <div className="carousel-details">
-                        <h4>{project.title}</h4>
-                        <p className="carousel-category">
-                          {project.category}
-                        </p>
-                        <div className="carousel-tools">
-                          <span className="tools-label">Tools & Features</span>
-                          <p>{project.tools}</p>
-                        </div>
-                      </div>
-                    </div>
                     <div className="carousel-image-wrapper">
                       <WorkImage
                         image={project.image}

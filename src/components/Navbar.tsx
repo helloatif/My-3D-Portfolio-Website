@@ -50,9 +50,9 @@ const Navbar = () => {
           className="navbar-connect"
           data-cursor="disable"
           target="_blank"
-          rel="noreferrer"
+          rel="noopener noreferrer"
         >
-          linkedin.com/in/atif-imran-531326286
+          LinkedIn
         </a>
         <ul>
           <li>

@@ -39,6 +39,20 @@
   font-size: 15px;
   letter-spacing: 1px;
   font-weight: 500;
+  padding: 8px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
+  color: #eae5ec;
+  transition: all 0.25s ease;
+  backdrop-filter: blur(8px);
+}
+
+.navbar-connect:hover {
+  background: rgba(94, 234, 212, 0.14);
+  border-color: var(--accentColor);
+  color: var(--accentColor);
+  box-shadow: 0 0 16px rgba(94, 234, 212, 0.12);
 }
 .navbar-title {
   font-weight: 700;
@@ -63,7 +77,9 @@
 }
 @media only screen and (min-width: 900px) {
   .navbar-connect {
-    display: block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
   }
 }
 @media only screen and (min-width: 1200px) {

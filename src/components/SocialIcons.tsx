@@ -88,18 +88,30 @@ const SocialIcons = () => {
           </a>
         </span>
       </div>
-      <a
-        className="resume-button"
-        href="/resume.pdf"
-        download="Atif-Imran-Resume.pdf"
-        target="_blank"
-        rel="noreferrer"
-      >
-        <HoverLinks text="RESUME" />
-        <span>
-          <TbNotes />
-        </span>
-      </a>
+      <div className="resume-actions">
+        <a
+          className="resume-button"
+          href="/ATIFIMRAN_RESUME__.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <HoverLinks text="VIEW" />
+          <span>
+            <TbNotes />
+          </span>
+        </a>
+        <a
+          className="resume-button resume-button-download"
+          href="/ATIFIMRAN_RESUME__.pdf"
+          download="Atif-Imran-Resume.pdf"
+          rel="noopener noreferrer"
+        >
+          <HoverLinks text="DOWNLOAD" />
+          <span>
+            <TbNotes />
+          </span>
+        </a>
+      </div>
     </div>
   );
 };

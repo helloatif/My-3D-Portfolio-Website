@@ -6,10 +6,7 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Hi — I'm Atif Imran, a DevOps enthusiast focused on building reliable,
-          automated deployment pipelines and scalable cloud-native applications.
-          I enjoy working across CI/CD, containerization, and Kubernetes to ship
-          production-ready systems.
+          I am Atif Imran, a final year Computer Science student passionate about software engineering, backend development, and DevOps. I specialize in building scalable systems and automating workflows using Linux, Docker, Kubernetes, and CI/CD pipelines. My hands on experience spans full stack development along with a growing focus on cloud native infrastructure and AWS.
         </p>
         <h4>Education</h4>
         <p className="para">
@@ -18,9 +15,10 @@ const About = () => {
         </p>
         <h4>Technical Skills</h4>
         <p className="para">
-          Languages: Python, C++, JavaScript, Dart<br />
-          Cloud & DevOps: Docker, Kubernetes, GitHub Actions, Linux, Firebase<br />
-          Tools: Git, VS Code, REST APIs, Node.js
+          Python | JavaScript | C++ | Dart | Node.js | APIs 
+          | Linux | Docker | Docker Compose | Kubernetes | GitHub Actions | CI/CD | AWS | 
+          TCP/IP | DNS | HTTP/HTTPS | SSH | IP Address | Git | GitHub 
+          | VS Code | OOP | DSA | SDLC
         </p>
       </div>
     </div>

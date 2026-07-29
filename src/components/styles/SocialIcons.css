@@ -62,6 +62,34 @@
   transform-origin: left bottom;
   transform: translateX(100%) rotateZ(-90deg);
 }
+
+.resume-actions {
+  position: absolute;
+  z-index: 99;
+  right: 0;
+  bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-end;
+}
+
+.resume-actions .resume-button {
+  position: relative;
+  right: auto;
+  bottom: auto;
+  transform: none;
+  font-size: 15px;
+  line-height: 15px;
+}
+
+.resume-button-download {
+  color: #8f8f8f;
+}
+
+.resume-button-download:hover {
+  color: #fff;
+}
 .resume-button:hover {
   color: #fff;
 }
@@ -96,6 +124,17 @@ div.resume-button span {
     font-size: 20px;
     line-height: 20px;
   }
+
+  .resume-actions {
+    bottom: 32px;
+    gap: 14px;
+  }
+
+  .resume-actions .resume-button {
+    font-size: 20px;
+    line-height: 20px;
+  }
+
   div.resume-button span {
     font-size: 23px;
     margin-top: -1.5px;
