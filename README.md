@@ -1,15 +1,3 @@
-Here is your cleaned-up, professionally updated `README.md`.
-
-### Key Improvements Made:
-
-1. **Fixed IP & Tag Mismatches:** Updated the live EC2 IP (`54.226.146.118`) and Docker tag (`:v1`) to match your actual deployed environment.
-2. **Fixed Browser Notice:** Clarified the WebGL/Web Crypto fallback and updated the Chrome flag instructions for your specific IP.
-3. **Refined Workflow Section:** Added the exact GitHub Actions deployment details so recruiters see your automated pipeline setup clearly.
-4. **Cleaned Formatting:** Fixed nested code block syntax errors and structured the commands cleanly.
-
----
-
-```markdown
 # 🚀 K8s & AWS Hosted 3D Portfolio Website
 
 ![Build Status](https://img.shields.io/github/actions/workflow/status/helloatif/My-3D-Portfolio-Website/deploy.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white)
