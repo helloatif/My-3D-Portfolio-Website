@@ -91,22 +91,22 @@ const SocialIcons = () => {
       <div className="resume-actions">
         <a
           className="resume-button"
-          href="/ATIFIMRAN_RESUME__.pdf"
+          href="/Atif_Imran_Resume_(DE).pdf"
           target="_blank"
           rel="noopener noreferrer"
         >
-          <HoverLinks text="VIEW" />
+          <HoverLinks text="View CV" />
           <span>
             <TbNotes />
           </span>
         </a>
         <a
           className="resume-button resume-button-download"
-          href="/ATIFIMRAN_RESUME__.pdf"
-          download="Atif-Imran-Resume.pdf"
+          href="/Atif_Imran_Resume_(DE).pdf"
+          download="Atif_Imran_Resume_(DE).pdf"
           rel="noopener noreferrer"
         >
-          <HoverLinks text="DOWNLOAD" />
+          <HoverLinks text="Download CV" />
           <span>
             <TbNotes />
           </span>
