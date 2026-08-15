@@ -24,23 +24,23 @@ The 3D portfolio is live and automated on AWS EC2!
 
 ## 📋 Project Overview
 
-A fully containerized 3D interactive portfolio website running locally on a Kubernetes cluster and deployed live to AWS using Infrastructure as Code (IaC) and GitHub Actions CI/CD. This project showcases an interactive 3D web application built with React, Three.js, and GSAP, orchestrated via Docker, Minikube, Terraform, and automated deployment pipelines.
+A modern 3D interactive portfolio website built with React, Vite, Three.js, and GSAP. The project highlights an immersive landing experience, cloud-focused engineering profile, and a strong emphasis on backend architecture, DevOps workflows, and scalable application design.
 
 ### 👤 About Me
 
 **Atif Imran**  
-*Aspiring DevOps & Cloud Engineer*  
-Passionate about building scalable systems, containerized environments, CI/CD pipelines, and cloud-native infrastructure!
+*Software Engineer • Cloud & DevOps Enthusiast*  
+Final-year Computer Science student passionate about Software Engineering, Backend Development, Cloud, and DevOps. Experienced with Node.js, TypeScript, PostgreSQL, Docker, Kubernetes, CI/CD, AWS, and Terraform. Currently building TeamFlow, a production-style backend project focused on scalable architecture, security, caching, and monitoring.
 
 ---
 
 ## 🚀 Featured Projects & Highlights
 
-* ☁️ **AWS Infrastructure as Code:** Provisioned AWS EC2 instance and Security Groups using Terraform (`terraform/`).
-* 🐳 **Multi-Stage Containerization:** Optimized Docker build hosted on Docker Hub (`atifimran/portfolio-website:v1`) serving production static assets using high-performance Nginx.
-* 🔄 **Automated CI/CD Pipeline:** Integrated GitHub Actions workflow that automatically builds the Vite frontend, packages the Docker image, pushes to Docker Hub, and pulls the fresh container onto AWS EC2 on every push to `main`.
-* ☸️ **Kubernetes Orchestration:** Local deployment and service exposure running via Minikube cluster (`k8s/`).
-* 🤖 **One-Click Local Automation:** Automated local deployment via `./start-portfolio.sh` shell script.
+* ☁️ **Cloud & DevOps Focus:** Strong interest in infrastructure automation, container orchestration, and deployment workflows using Docker, Kubernetes, Terraform, and AWS.
+* 🐳 **Containerized Frontend Experience:** Optimized Vite + React portfolio setup with static asset serving and container-based local deployment.
+* 🔄 **Modern Development Workflow:** Built around a clean React codebase, modular UI structure, and Vite-based frontend pipeline.
+* ☸️ **Kubernetes & Local Deployment:** Local cluster support and service orchestration through Minikube and Kubernetes manifests (`k8s/`).
+* 🤖 **One-Click Local Automation:** Quick local startup using `./start-portfolio.sh` for faster iteration and testing.
 
 ---
 
