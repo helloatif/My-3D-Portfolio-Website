@@ -5,7 +5,7 @@ const Career = () => {
     <div className="career-section section-container">
       <div className="career-container">
         <h2>
-          Education
+          Education &amp; Growth
         </h2>
         <div className="career-info">
           <div className="career-timeline">
@@ -17,37 +17,37 @@ const Career = () => {
                 <h4>BS Computer Science</h4>
                 <h5>University of Management &amp; Technology</h5>
               </div>
-              <h3>2022–26</h3>
+              <h3>2022–2026</h3>
             </div>
             <p>
-              Final-year undergraduate study focused on software engineering,
-              backend development, cloud computing, and practical system design.
+              Final-year Computer Science student focused on software engineering,
+              backend systems, databases, and cloud computing.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Academic Projects</h4>
-                <h5>Hands-on learning</h5>
+                <h4>Hands-On Projects</h4>
+                <h5>Practical Development</h5>
               </div>
-              <h3>ONGOING</h3>
+              <h3>BUILDING</h3>
             </div>
             <p>
-              Academic and personal projects that strengthen full stack
-              development, APIs, automation, and cloud-native problem solving.
+              Developing TeamFlow and practical backend, DevOps, and cloud
+              projects to strengthen real-world engineering skills.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Current Learning</h4>
-                <h5>AWS, networking, automation</h5>
+                <h4>Cloud &amp; DevOps</h4>
+                <h5>Current Focus</h5>
               </div>
               <h3>NOW</h3>
             </div>
             <p>
-              Expanding knowledge in AWS cloud, networking, and infrastructure
-              automation to support scalable software and deployment workflows.
+              Expanding hands-on experience in Docker, Kubernetes, CI/CD, AWS,
+              monitoring, automation, and deployment workflows.
             </p>
           </div>
           <div className="career-info-box">
@@ -59,8 +59,8 @@ const Career = () => {
               <h3>CS</h3>
             </div>
             <p>
-              Strong grounding in Python, JavaScript, C++, data structures,
-              object-oriented programming, and software development principles.
+              Strong grounding in Python, JavaScript, TypeScript, Node.js,
+              PostgreSQL, backend architecture, and system design.
             </p>
           </div>
         </div>

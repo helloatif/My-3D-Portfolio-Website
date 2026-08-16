@@ -90,18 +90,19 @@ const WhatIDo = () => {
 
             <div className="what-content-in">
               <h3><strong><em>CLOUD &amp; DEVOPS</em></strong></h3>
-              <h4>Automating infrastructure and deployments</h4>
+              <h4>Automating infrastructure and deployment workflows</h4>
               <p>
-                I build containerized applications, automate pipelines, and
-                explore cloud technologies using Linux, Docker, Kubernetes
-                and AWS to create reliable and scalable deployment workflows.
+                I work with containerized applications, CI/CD pipelines, and cloud
+                infrastructure using Linux, Docker, Kubernetes, and AWS, with a focus on
+                reliable and scalable deployment workflows.
               </p>
-              <h5>Skillset &amp; tools</h5>
+              <h5>Skills &amp; Tools</h5>
               <div className="what-content-flex">
                 <div className="what-tags">Linux</div>
                 <div className="what-tags">Docker</div>
                 <div className="what-tags">Kubernetes</div>
                 <div className="what-tags">AWS</div>
+                <div className="what-tags">CI/CD</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -126,17 +127,18 @@ const WhatIDo = () => {
             <div className="what-corner"></div>
             <div className="what-content-in">
               <h3><strong><em>SOFTWARE ENGINEERING</em></strong></h3>
-              <h4>Building reliable software solutions</h4>
+              <h4>Building reliable backend systems</h4>
               <p>
-                I design and develop scalable applications with a focus on clean
-                architecture.
+                I build backend applications and APIs using TypeScript, Node.js,
+                Express.js, and PostgreSQL, with a focus on clean architecture,
+                authentication, and maintainable system design.
               </p>
-              <h5>Skillset &amp; tools</h5>
+              <h5>Skills &amp; Tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">Python</div>
-                <div className="what-tags">JavaScript</div>
+                <div className="what-tags">TypeScript</div>
                 <div className="what-tags">Node.js</div>
-                <div className="what-tags">REST APIs</div>
+                <div className="what-tags">Express.js</div>
+                <div className="what-tags">PostgreSQL</div>
               </div>
               <div className="what-arrow"></div>
             </div>

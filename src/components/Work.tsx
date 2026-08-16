@@ -5,31 +5,40 @@ import { MdArrowBack, MdArrowForward } from "react-icons/md";
 
 const projects = [
   {
-    title: "AI-Based Urdu & Punjabi Learning App",
+    title: "AI Learning App",
     category: "Mobile App",
     tools: "Flutter, Firebase, XLM-RoBERTa",
     image: "https://placehold.co/600x400/6366f1/ffffff?text=AI-Learning-App",
-    link: "https://github.com/helloatif/Ai-Learning-App-Urdu-and-Punjabi",
+    link: "https://github.com/helloatif/Ai-Learning-App-Urdu-and-Punjabi/blob/main/README.md",
     description:
       "Developed a bilingual mobile learning app with AI-powered grammar correction using XLM-RoBERTa.",
   },
   {
-    title: "DevSecOps Pipeline & Kubernetes Deployment",
+    title: "DevSecOps",
     category: "CI/CD & Kubernetes",
     tools: "Docker, Kubernetes, GitHub Actions, Node.js",
     image: "https://placehold.co/600x400/0ea5a4/ffffff?text=DevSecOps",
-    link: "https://github.com/helloatif/devsecops-workshop",
+    link: "https://github.com/helloatif/devsecops-workshop/blob/main/README.md",
     description:
       "Built and deployed a containerized Node.js application using Docker and Kubernetes (Minikube), implementing a complete CI/CD pipeline with GitHub Actions.",
   },
   {
-    title: "2D F1 Racing Game",
-    category: "Game Development",
-    tools: "C++, Game Dev, OOP",
-    image: "https://placehold.co/600x400/f97316/ffffff?text=F1-Game",
-    link: "https://github.com/helloatif/f1-racing-game",
+    title: "TeamFlow",
+    category: "Backend & Platform",
+    tools: "Node.js, TypeScript, PostgreSQL, Redis, Docker",
+    image: "https://placehold.co/600x400/f97316/ffffff?text=TeamFlow",
+    link: "https://github.com/helloatif/Teamflow/blob/docs-and-production/README.md",
     description:
-      "Developed a 2D racing game with lap tracking, collision detection, and performance-optimized architecture.",
+      "Production-style team collaboration backend focused on scalable architecture, secure APIs, caching, monitoring, and operational reliability.",
+  },
+  {
+    title: "AI Stock Prediction",
+    category: "AI & Analytics",
+    tools: "Python, Machine Learning, Time Series, Forecasting",
+    image: "https://placehold.co/600x400/22c55e/ffffff?text=AI-Stock-Prediction",
+    link: "https://github.com/helloatif/Ai-stock-prediction/tree/main/AI-Stock-Prediction",
+    description:
+      "Forecasting-focused AI project for stock market trend analysis using predictive modeling and historical data insights.",
   },
 ];
 
