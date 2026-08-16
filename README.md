@@ -14,7 +14,7 @@
 
 The 3D portfolio is live and automated on AWS EC2!
 
-* 🔗 **Live Web Address:** `http://54.226.146.118`
+* 🔗 **Live Web Address:** `https://awshostingportfolio.netlify.app`
 * 🐳 **Docker Hub Repository:** `atifimran/portfolio-website:v1`
 
 > ⚠️ **Browser Notice for 3D Assets:** 
